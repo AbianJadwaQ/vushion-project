@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A meaningful tradition captured with care and respect.">
+    <title>Siraman — Vushion Project</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="vushion_detail_body">
+
+    <header id="vushion_header">
+        <a class="vushion_brand" href="index.html#home">
+            <img src="assets/images/vushion-logo.png" alt="Vushion Project">
+            <span>VUSHION <b>PROJECT</b></span>
+        </a>
+
+        <a class="vushion_back_link" href="index.html#services">← BACK TO HOME</a>
+    </header>
+
+    <main class="vushion_detail_main">
+        <p class="vushion_kicker">VUSHION PROJECT • PORTFOLIO</p>
+        <h1>Siraman</h1>
+        <p class="vushion_detail_intro">A meaningful tradition captured with care and respect.</p>
+
+        <div class="vushion_detail_count">12 PHOTOGRAPHS</div>
+
+        <div class="vushion_detail_grid">
+            <button class="vushion_detail_photo" type="button" data-full="assets/images/gallery/siraman/siraman_01.jpg" data-caption="Siraman — 01">
+                <img loading="lazy" src="assets/images/gallery/siraman/siraman_01.jpg" alt="Siraman photo 1">
+                <span>VIEW PHOTO ↗</span>
+            </button>
+
+            <button class="vushion_detail_photo" type="button" data-full="assets/images/gallery/siraman/siraman_02.jpg" data-caption="Siraman — 02">
+                <img loading="lazy" src="assets/images/gallery/siraman/siraman_02.jpg" alt="Siraman photo 2">
+                <span>VIEW PHOTO ↗</span>
+            </button>
+
+            <button class="vushion_detail_photo" type="button" data-full="assets/images/gallery/siraman/siraman_03.jpg" data-caption="Siraman — 03">
+                <img loading="lazy" src="assets/images/gallery/siraman/siraman_03.jpg" alt="Siraman photo 3">
+                <span>VIEW PHOTO ↗</span>
+            </button>
+
+            <button class="vushion_detail_photo" type="button" data-full="assets/images/gallery/siraman/siraman_04.jpg" data-caption="Siraman — 04">
+                <img loading="lazy" src="assets/images/gallery/siraman/siraman_04.jpg" alt="Siraman photo 4">
+                <span>VIEW PHOTO ↗</span>
+            </button>
+
+            <button class="vushion_detail_photo" type="button" data-full="assets/images/gallery/siraman/siraman_05.jpg" data-caption="Siraman — 05">
+                <img loading="lazy" src="assets/images/gallery/siraman/siraman_05.jpg" alt="Siraman photo 5">
+                <span>VIEW PHOTO ↗</span>
+            </button>
+
+            <button class="vushion_detail_photo" type="button" data-full="assets/images/gallery/siraman/siraman_06.jpg" data-caption="Siraman — 06">
+                <img loading="lazy" src="assets/images/gallery/siraman/siraman_06.jpg" alt="Siraman photo 6">
+                <span>VIEW PHOTO ↗</span>
+            </button>
+
+            <button class="vushion_detail_photo" type="button" data-full="assets/images/gallery/siraman/siraman_07.jpg" data-caption="Siraman — 07">
+                <img loading="lazy" src="assets/images/gallery/siraman/siraman_07.jpg" alt="Siraman photo 7">
+                <span>VIEW PHOTO ↗</span>
+            </button>
+
+            <button class="vushion_detail_photo" type="button" data-full="assets/images/gallery/siraman/siraman_08.jpg" data-caption="Siraman — 08">
+                <img loading="lazy" src="assets/images/gallery/siraman/siraman_08.jpg" alt="Siraman photo 8">
+                <span>VIEW PHOTO ↗</span>
+            </button>
+
+            <button class="vushion_detail_photo" type="button" data-full="assets/images/gallery/siraman/siraman_09.jpg" data-caption="Siraman — 09">
+                <img loading="lazy" src="assets/images/gallery/siraman/siraman_09.jpg" alt="Siraman photo 9">
+                <span>VIEW PHOTO ↗</span>
+            </button>
+
+            <button class="vushion_detail_photo" type="button" data-full="assets/images/gallery/siraman/siraman_10.jpg" data-caption="Siraman — 10">
+                <img loading="lazy" src="assets/images/gallery/siraman/siraman_10.jpg" alt="Siraman photo 10">
+                <span>VIEW PHOTO ↗</span>
+            </button>
+
+            <button class="vushion_detail_photo" type="button" data-full="assets/images/gallery/siraman/siraman_11.jpg" data-caption="Siraman — 11">
+                <img loading="lazy" src="assets/images/gallery/siraman/siraman_11.jpg" alt="Siraman photo 11">
+                <span>VIEW PHOTO ↗</span>
+            </button>
+
+            <button class="vushion_detail_photo" type="button" data-full="assets/images/gallery/siraman/siraman_12.jpg" data-caption="Siraman — 12">
+                <img loading="lazy" src="assets/images/gallery/siraman/siraman_12.jpg" alt="Siraman photo 12">
+                <span>VIEW PHOTO ↗</span>
+            </button>
+        </div>
+
+        <a class="vushion_btn vushion_btn_primary" href="index.html#services">← Kembali ke kategori</a>
+    </main>
+
+    <div class="vushion_lightbox" id="vushion_detail_lightbox">
+        <button type="button" id="vushion_detail_close" aria-label="Close">×</button>
+        <img id="vushion_detail_full" src="" alt="">
+        <p id="vushion_detail_caption"></p>
+    </div>
+
+    <script>
+        const lb = document.getElementById('vushion_detail_lightbox'),
+        full = document.getElementById('vushion_detail_full'),
+        cap = document.getElementById('vushion_detail_caption');
+
+        document.querySelectorAll('.vushion_detail_photo').forEach(b => b.addEventListener('click', () => {
+            full.src = b.dataset.full;
+            cap.textContent = b.dataset.caption;
+            lb.classList.add('open')
+        }));
+
+        function closeLb(){
+            lb.classList.remove('open');
+            full.src = ''
+        }
+
+        document.getElementById('vushion_detail_close').addEventListener('click', closeLb);
+
+        lb.addEventListener('click', e => {
+            if(e.target === lb) closeLb()
+        });
+
+        document.addEventListener('keydown', e => {
+            if(e.key === 'Escape') closeLb()
+        });
+    </script>
+
+</body>
+</html>
